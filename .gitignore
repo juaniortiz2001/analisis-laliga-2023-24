@@ -216,3 +216,37 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# === Reglas específicas del proyecto Análisis La Liga ===
+
+# Notebooks Colab y Jupyter temporales
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Archivos sensibles - NUNCA subir credenciales al repo
+*.token
+*.secret
+*_NO_SUBIR*
+.env
+credentials.json
+
+# Datasets pesados (>10MB) que deberían descargarse aparte
+# (mantenemos la regla pero los CSVs livianos del proyecto SÍ se versionan)
+*.parquet
+*.feather
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
